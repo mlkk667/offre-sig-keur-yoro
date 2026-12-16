@@ -1,6 +1,6 @@
 ---
-title: Offre technique
 layout: default
+title: Offre technique
 permalink: /
 ---
 
