@@ -1,4 +1,3 @@
-
 ---
 title: Offre financière
 layout: default
