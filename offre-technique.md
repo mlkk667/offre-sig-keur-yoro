@@ -1,6 +1,7 @@
 ---
 title: Offre technique
 layout: default
+permalink: /
 ---
 
 # PARTIE I — OFFRE TECHNIQUE
