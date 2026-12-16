@@ -3,7 +3,7 @@ title: Offre technique
 layout: default
 ---
 
-# PARTIE I — OFFRE TECHNIQUE
+# PARTIE I  OFFRE TECHNIQUE
 
 ## Mise en place d'un Système d'Information Géographique de la commune de Keur-Yoro
 
@@ -86,7 +86,7 @@ Mettre en place un SIG communal permettant de centraliser, visualiser, analyser 
 
 Le projet sera organisé en cinq phases techniques complémentaires.
 
-## 4.1. Phase 1 — Acquisition drone et levé GNSS
+## 4.1. Phase 1 : Acquisition drone et levé GNSS
 
 ### Acquisition aérienne
 
@@ -123,7 +123,7 @@ Ces mesures permettront le géoréférencement de l'orthophoto et l'évaluation 
 - RMSE planimétrique ≤ 10 cm.
 - Aucun écart supérieur à 20 cm sur les points de contrôle.
 
-## 4.2. Phase 2 — Traitement photogrammétrique
+## 4.2. Phase 2 : Traitement photogrammétrique
 
 Le cabinet réalisera le traitement photogrammétrique sur une durée estimée à 11 jours.
 
@@ -149,7 +149,7 @@ Les opérations comprendront :
 
 La prestation porte uniquement sur la production de l'orthophoto. La génération d'un MNT ou d'un MNS n'est pas incluse.
 
-## 4.3. Phase 3 — Numérisation parcellaire et bâti
+## 4.3. Phase 3 : Numérisation parcellaire et bâti
 
 Les 12 000 parcelles estimées seront réparties en cinq zones de travail.
 
@@ -174,7 +174,7 @@ Les contrôles porteront sur :
 - La correspondance entre bâtiments et parcelles.
 - Un taux de complétude de numérisation d'au moins 98 %.
 
-## 4.4. Phase 4 — Enquête de terrain et rapprochement fiscal
+## 4.4. Phase 4 : Enquête de terrain et rapprochement fiscal
 
 ### Sélection et formation
 
@@ -240,7 +240,7 @@ Le rapprochement tiendra compte des adresses approximatives, des doublons et des
 
 Il ne constituera pas une validation juridique de la propriété foncière.
 
-## 4.5. Phase 5 — Base de données et développement WebSIG
+## 4.5. Phase 5 : Base de données et développement WebSIG
 
 ### Base PostgreSQL/PostGIS
 
@@ -328,11 +328,11 @@ La réception comprendra la QA/QC, la VABF, la VSR et l'établissement du procè
 | Formation utilisateurs | | | | | ● | ● |
 | Réception définitive | | | | | | ● |
 
-### Jalon intermédiaire — Mois 4
+### Jalon intermédiaire : Mois 4
 
 Présentation au conseil municipal de l'orthophoto, des cinq zones numérisées, de l'état d'avancement des enquêtes et des premiers résultats du rapprochement fiscal.
 
-### Jalon final — Mois 6
+### Jalon final : Mois 6
 
 Livraison de la base intégrée au WebSIG, formation des utilisateurs, validation des fonctionnalités et réception définitive.
 
@@ -364,4 +364,4 @@ Livraison de la base intégrée au WebSIG, formation des utilisateurs, validatio
 
 ---
 
-**Fin de la partie I — Offre technique.**
+**Fin de la partie I  Offre technique.**
