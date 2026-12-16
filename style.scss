@@ -1,0 +1,47 @@
+
+---
+---
+
+@import "minima";
+
+.site-header {
+  border-top: 4px solid #247b91;
+}
+
+.site-title {
+  font-weight: 700;
+  color: #247b91 !important;
+}
+
+.site-nav .page-link {
+  font-weight: 600;
+}
+
+.page-content {
+  max-width: 1100px;
+  padding-top: 40px;
+}
+
+h1, h2, h3 {
+  color: #247b91;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th {
+  background-color: #e8f4f6;
+  color: #244c58;
+}
+
+table th,
+table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+blockquote {
+  border-left: 4px solid #247b91;
+}
