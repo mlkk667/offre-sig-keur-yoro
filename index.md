@@ -31,13 +31,13 @@ Le projet couvre environ **800 hectares**, avec un patrimoine estimé à **12 00
 
 ## Documents du projet
 
-### 01 — Offre technique
+### 01 Offre technique
 
 Présentation du contexte, des objectifs, de la méthodologie, des moyens mobilisés, du calendrier et des livrables.
 
 [Consulter l'offre technique →](offre-technique.md)
 
-### 02 — Offre financière
+### 02 Offre financière
 
 Présentation du bordereau des prix, du budget global, de la réserve pour imprévus et des modalités de règlement.
 
