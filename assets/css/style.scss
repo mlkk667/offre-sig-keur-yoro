@@ -3,54 +3,60 @@
 
 @import "minima";
 
-/* COULEURS GENERALES */
+/* COULEURS */
 :root {
   --sidebar-bg: #183B4E;
   --sidebar-hover: #315B70;
-  --sidebar-text: #FFFFFF;
   --accent: #247B91;
 }
 
-/* CONTENU PRINCIPAL */
+/* CORPS DU SITE */
 body {
   padding-left: 260px;
   background: #ffffff;
 }
 
-.wrapper {
-  max-width: 1100px;
-}
-
-/* MENU LATERAL */
-.site-nav {
+/* BARRE LATERALE */
+.site-header {
   position: fixed;
   top: 0;
   left: 0;
   bottom: 0;
   width: 260px;
+  height: 100vh;
   box-sizing: border-box;
   background: var(--sidebar-bg);
-  padding: 30px 20px;
-  overflow-y: auto;
+  border: none;
   z-index: 1000;
-  border-right: 1px solid #315B70;
+  overflow-y: auto;
 }
 
-/* TITRE DU SITE */
-.site-header {
-  border-top: none;
+.site-header .wrapper {
+  padding: 30px 20px;
+  width: auto;
+  max-width: none;
 }
 
+/* TITRE */
 .site-title {
-  color: var(--sidebar-text) !important;
-  font-size: 23px;
-  font-weight: 700;
   display: block;
   float: none;
-  margin-bottom: 30px;
+  color: #ffffff !important;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 35px;
+  line-height: 1.4;
 }
 
-/* LIENS DU MENU */
+/* NAVIGATION */
+.site-nav {
+  float: none;
+  position: static;
+  width: 100%;
+  background: transparent;
+  border: none;
+}
+
 .site-nav .trigger {
   display: flex;
   flex-direction: column;
@@ -60,21 +66,22 @@ body {
 .site-nav .page-link {
   display: block;
   float: none;
+  color: #ffffff !important;
   padding: 12px 14px;
-  color: #FFFFFF !important;
+  margin: 0;
   font-size: 15px;
   font-weight: 500;
-  border-radius: 6px;
   text-decoration: none;
-  margin: 0;
+  border-radius: 6px;
+  line-height: 1.5;
 }
 
 .site-nav .page-link:hover {
   background: var(--sidebar-hover);
-  color: #FFFFFF !important;
+  color: #ffffff !important;
 }
 
-/* MASQUER LE MENU MOBILE MINIMA */
+/* SUPPRESSION DU BOUTON MOBILE MINIMA */
 .site-nav .menu-icon {
   display: none;
 }
@@ -83,12 +90,14 @@ body {
   display: none;
 }
 
-/* CONTENU DES PAGES */
+/* CONTENU PRINCIPAL */
 .page-content {
-  padding-top: 45px;
-  padding-bottom: 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 45px 30px 60px;
 }
 
+/* TITRES */
 h1, h2, h3 {
   color: var(--accent);
 }
@@ -121,22 +130,30 @@ table td {
   border: 1px solid #dddddd;
 }
 
-/* RESPONSIVE : TELEPHONE */
+/* VERSION MOBILE */
 @media screen and (max-width: 700px) {
 
   body {
     padding-left: 0;
   }
 
-  .site-nav {
+  .site-header {
     position: relative;
     width: 100%;
     height: auto;
+    min-height: 0;
+  }
+
+  .site-header .wrapper {
     padding: 15px;
   }
 
   .site-title {
     margin-bottom: 10px;
+  }
+
+  .site-nav {
+    float: none;
   }
 
   .site-nav .trigger {
@@ -151,7 +168,6 @@ table td {
   }
 
   .page-content {
-    padding-top: 25px;
+    padding: 25px 15px;
   }
-
 }
