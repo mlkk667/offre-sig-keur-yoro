@@ -1,6 +1,6 @@
 ---
-layout: default
 title: Offre technique
+layout: default
 ---
 
 # PARTIE I — OFFRE TECHNIQUE
