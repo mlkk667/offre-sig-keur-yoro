@@ -64,7 +64,7 @@ Le règlement est proposé en trois échéances correspondant aux principales é
 | 3 | Réception définitive au mois 6 | 30 % | 4 867 236 FCFA |
 | | **TOTAL** | **100 %** | **16 224 120 FCFA** |
 
-## 3.1. Première échéance — Démarrage
+## 3.1. Première échéance : Démarrage
 
 Le premier versement permettra de financer :
 
@@ -73,7 +73,7 @@ Le premier versement permettra de financer :
 - Les acquisitions et équipements.
 - Le lancement des opérations de terrain.
 
-## 3.2. Deuxième échéance — Version intermédiaire
+## 3.2. Deuxième échéance : Version intermédiaire
 
 Le deuxième versement interviendra à la fin du quatrième mois après présentation au conseil municipal des éléments suivants :
 
@@ -83,7 +83,7 @@ Le deuxième versement interviendra à la fin du quatrième mois après présent
 - Premiers résultats du rapprochement fiscal.
 - Présentation de la version intermédiaire.
 
-## 3.3. Troisième échéance — Réception définitive
+## 3.3. Troisième échéance : Réception définitive
 
 Le dernier versement interviendra à la fin du sixième mois après :
 
