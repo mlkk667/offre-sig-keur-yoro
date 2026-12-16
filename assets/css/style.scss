@@ -1,47 +1,157 @@
-
 ---
 ---
 
 @import "minima";
 
+/* COULEURS GENERALES */
+:root {
+  --sidebar-bg: #183B4E;
+  --sidebar-hover: #315B70;
+  --sidebar-text: #FFFFFF;
+  --accent: #247B91;
+}
+
+/* CONTENU PRINCIPAL */
+body {
+  padding-left: 260px;
+  background: #ffffff;
+}
+
+.wrapper {
+  max-width: 1100px;
+}
+
+/* MENU LATERAL */
+.site-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 260px;
+  box-sizing: border-box;
+  background: var(--sidebar-bg);
+  padding: 30px 20px;
+  overflow-y: auto;
+  z-index: 1000;
+  border-right: 1px solid #315B70;
+}
+
+/* TITRE DU SITE */
 .site-header {
-  border-top: 4px solid #247b91;
+  border-top: none;
 }
 
 .site-title {
+  color: var(--sidebar-text) !important;
+  font-size: 23px;
   font-weight: 700;
-  color: #247b91 !important;
+  display: block;
+  float: none;
+  margin-bottom: 30px;
+}
+
+/* LIENS DU MENU */
+.site-nav .trigger {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
 .site-nav .page-link {
-  font-weight: 600;
+  display: block;
+  float: none;
+  padding: 12px 14px;
+  color: #FFFFFF !important;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 6px;
+  text-decoration: none;
+  margin: 0;
 }
 
+.site-nav .page-link:hover {
+  background: var(--sidebar-hover);
+  color: #FFFFFF !important;
+}
+
+/* MASQUER LE MENU MOBILE MINIMA */
+.site-nav .menu-icon {
+  display: none;
+}
+
+.site-nav input {
+  display: none;
+}
+
+/* CONTENU DES PAGES */
 .page-content {
-  max-width: 1100px;
-  padding-top: 40px;
+  padding-top: 45px;
+  padding-bottom: 60px;
 }
 
 h1, h2, h3 {
-  color: #247b91;
+  color: var(--accent);
 }
 
+h1 {
+  font-size: 30px;
+}
+
+h2 {
+  margin-top: 35px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* TABLEAUX */
 table {
   width: 100%;
   border-collapse: collapse;
+  font-size: 14px;
 }
 
 table th {
-  background-color: #e8f4f6;
-  color: #244c58;
+  background: #E8F4F6;
+  color: #244C58;
 }
 
 table th,
 table td {
-  padding: 10px;
-  border: 1px solid #ddd;
+  padding: 11px;
+  border: 1px solid #dddddd;
 }
 
-blockquote {
-  border-left: 4px solid #247b91;
+/* RESPONSIVE : TELEPHONE */
+@media screen and (max-width: 700px) {
+
+  body {
+    padding-left: 0;
+  }
+
+  .site-nav {
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding: 15px;
+  }
+
+  .site-title {
+    margin-bottom: 10px;
+  }
+
+  .site-nav .trigger {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .site-nav .page-link {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .page-content {
+    padding-top: 25px;
+  }
+
 }
