@@ -1,7 +1,8 @@
 
 ---
-title: Offre SIG – Keur-Yoro
 layout: default
+title: Accueil
+permalink: /
 ---
 
 # Mise en place du Système d'Information Géographique de Keur-Yoro
