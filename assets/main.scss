@@ -1,0 +1,173 @@
+---
+---
+
+@import "minima";
+
+/* COULEURS */
+:root {
+  --sidebar-bg: #183B4E;
+  --sidebar-hover: #315B70;
+  --accent: #247B91;
+}
+
+/* CORPS DU SITE */
+body {
+  padding-left: 260px;
+  background: #ffffff;
+}
+
+/* BARRE LATERALE */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 260px;
+  height: 100vh;
+  box-sizing: border-box;
+  background: var(--sidebar-bg);
+  border: none;
+  z-index: 1000;
+  overflow-y: auto;
+}
+
+.site-header .wrapper {
+  padding: 30px 20px;
+  width: auto;
+  max-width: none;
+}
+
+/* TITRE */
+.site-title {
+  display: block;
+  float: none;
+  color: #ffffff !important;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 35px;
+  line-height: 1.4;
+}
+
+/* NAVIGATION */
+.site-nav {
+  float: none;
+  position: static;
+  width: 100%;
+  background: transparent;
+  border: none;
+}
+
+.site-nav .trigger {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.site-nav .page-link {
+  display: block;
+  float: none;
+  color: #ffffff !important;
+  padding: 12px 14px;
+  margin: 0;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 6px;
+  line-height: 1.5;
+}
+
+.site-nav .page-link:hover {
+  background: var(--sidebar-hover);
+  color: #ffffff !important;
+}
+
+/* SUPPRESSION DU BOUTON MOBILE MINIMA */
+.site-nav .menu-icon {
+  display: none;
+}
+
+.site-nav input {
+  display: none;
+}
+
+/* CONTENU PRINCIPAL */
+.page-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 45px 30px 60px;
+}
+
+/* TITRES */
+h1, h2, h3 {
+  color: var(--accent);
+}
+
+h1 {
+  font-size: 30px;
+}
+
+h2 {
+  margin-top: 35px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* TABLEAUX */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+table th {
+  background: #E8F4F6;
+  color: #244C58;
+}
+
+table th,
+table td {
+  padding: 11px;
+  border: 1px solid #dddddd;
+}
+
+/* VERSION MOBILE */
+@media screen and (max-width: 700px) {
+
+  body {
+    padding-left: 0;
+  }
+
+  .site-header {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+  }
+
+  .site-header .wrapper {
+    padding: 15px;
+  }
+
+  .site-title {
+    margin-bottom: 10px;
+  }
+
+  .site-nav {
+    float: none;
+  }
+
+  .site-nav .trigger {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .site-nav .page-link {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .page-content {
+    padding: 25px 15px;
+  }
+}
