@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Offre technique
-permalink: /offre-technique/
+title: Offre financière
+permalink: /offre-financiere/
 ---
 
 # PARTIE II  OFFRE FINANCIÈRE
