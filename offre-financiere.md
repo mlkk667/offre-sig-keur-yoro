@@ -127,4 +127,4 @@ Signature et cachet :
 
 ---
 
-**Fin de la partie II — Offre financière.**
+**Fin de la partie II  Offre financière.**
