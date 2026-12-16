@@ -4,7 +4,7 @@ title: Offre financière
 permalink: /
 ---
 
-# PARTIE II — OFFRE FINANCIÈRE
+# PARTIE II  OFFRE FINANCIÈRE
 
 ## Mise en place d'un Système d'Information Géographique de la commune de Keur-Yoro
 
