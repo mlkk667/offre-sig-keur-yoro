@@ -1,4 +1,3 @@
-
 ---
 title: Offre technique
 layout: default
