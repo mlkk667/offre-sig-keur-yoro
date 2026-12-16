@@ -1,0 +1,15 @@
+
+title: SIG de Keur Yoro
+description: Offre technique et financière pour la mise en place du SIG communal de Keur-Yoro
+theme: minima
+
+markdown: kramdown
+
+header_pages:
+  - index.md
+  - offre-technique.md
+  - offre-financiere.md
+
+plugins:
+  - jekyll-relative-links
+  - jekyll-seo-tag
