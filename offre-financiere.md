@@ -1,7 +1,6 @@
 ---
-layout: default
 title: Offre financière
-permalink: /
+layout: default
 ---
 
 # PARTIE II  OFFRE-FINANCIÈRE
